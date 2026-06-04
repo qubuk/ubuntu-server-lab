@@ -44,7 +44,8 @@ ubuntu-server-lab/
 ├── scripts/
 ├── configs/
 ├── screenshots/
-└── troubleshooting/```
+└── troubleshooting/
+```
 
 ##Documentation approach
 
